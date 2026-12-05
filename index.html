@@ -178,6 +178,37 @@ footer{padding:32px 0;color:var(--mute);border-top:1px solid var(--line);font-si
 .sale-banner h2{margin:0 0 6px}
 .sale-banner p{color:var(--mute)}
 .sale-banner:hover .btn{filter:brightness(1.1)}
+/* Epic Games mystery game banner */
+.mystery{padding:28px 0 8px}
+.mbanner{position:relative;overflow:hidden;isolation:isolate;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:36px;border:1px solid var(--line);background:radial-gradient(700px 420px at 90% 10%,rgba(255,92,122,.4),transparent 60%),radial-gradient(600px 420px at 0 100%,rgba(77,225,210,.22),transparent 60%),linear-gradient(135deg,#2c1f78,#14102b)}
+.mtop{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.mbadge{display:inline-block;background:var(--sun);color:#2a1d00;font-weight:700;font-size:.85rem;padding:4px 14px;border-radius:999px;margin-bottom:16px}
+.mystery.out .mbadge{background:var(--cyan);color:#06201d}
+.mcontent h2{font-size:clamp(2.2rem,4.8vw,3.9rem);max-width:14ch;margin-bottom:12px}
+.mcontent p{color:#d8d0f5;max-width:50ch;margin-bottom:22px;font-size:1.1rem}
+.mystery:not(.out) .post,.mystery.out .pre,.mystery.out .mq{display:none}
+/* the eye-catching picture part */
+.mart{position:relative;display:grid;place-items:center;padding:16px}
+.mglow{position:absolute;width:85%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,92,122,.7),rgba(255,201,60,.28) 45%,transparent 70%);filter:blur(34px);z-index:-1;animation:mpulse 4s ease-in-out infinite}
+.mframe{position:relative;width:min(100%,340px);aspect-ratio:4/5;border-radius:26px;padding:4px;background:linear-gradient(135deg,var(--coral),var(--sun),var(--cyan));box-shadow:0 26px 60px rgba(0,0,0,.55),0 0 50px rgba(255,92,122,.35);transform:rotate(3deg);animation:mfloat 6s ease-in-out infinite}
+.minner{position:relative;height:100%;border-radius:22px;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,rgba(255,201,60,.3),transparent 60%),linear-gradient(160deg,#3d2c9e,#14102b)}
+.minner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.minner::after{content:"";position:absolute;top:0;bottom:0;width:40%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.28),transparent);animation:mshine 5s ease-in-out infinite;pointer-events:none}
+.mq{font:800 9rem/1 "Bricolage Grotesque",sans-serif;color:#fff;text-shadow:0 0 34px rgba(255,201,60,.8)}
+.msticker{position:absolute;top:-14px;right:-12px;z-index:2;background:var(--sun);color:#2a1d00;font:800 1.05rem "Bricolage Grotesque",sans-serif;padding:8px 18px;border-radius:999px;transform:rotate(8deg);box-shadow:0 8px 20px rgba(0,0,0,.4)}
+@keyframes mfloat{0%,100%{transform:rotate(3deg) translateY(0)}50%{transform:rotate(3deg) translateY(-12px)}}
+@keyframes mpulse{0%,100%{opacity:.7;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes mshine{0%{transform:translateX(-130%) skewX(-20deg)}60%,100%{transform:translateX(260%) skewX(-20deg)}}
+@media(prefers-reduced-motion:reduce){.mframe,.mglow,.minner::after{animation:none}}
+/* countdown at the bottom of the banner */
+.mcount{display:flex;gap:18px 24px;flex-wrap:wrap;align-items:center;padding-top:24px;border-top:1px solid rgba(255,255,255,.12)}
+.mcount .boxes{display:flex;gap:10px}
+.mcount .box{min-width:110px;text-align:center;background:rgba(20,16,43,.75);border:1px solid var(--line);border-radius:16px;padding:12px 8px;backdrop-filter:blur(6px)}
+.mcount .box b{display:block;font:800 clamp(1.8rem,5vw,2.8rem)/1 "Bricolage Grotesque",sans-serif;color:var(--sun)}
+.mcount .box span{font-size:.78rem;color:var(--mute)}
+.mdate{font-weight:700}
+.mdate small{display:block;color:var(--mute);font-weight:400}
+@media(max-width:800px){.mbanner{padding:24px}.mtop{grid-template-columns:1fr;gap:24px}.mart{order:-1}.mframe{width:min(68%,250px)}.mq{font-size:6.5rem}.mcount .box{min-width:64px}}
 /* ===== HIDE A GAME EVERYWHERE =====
    Every game card carries a tag like x-mark-of-the-deep. To hide that game in ALL sections at once,
    delete the slash-star at the start and the star-slash at the end of its line below. To show it again, put them back. */
@@ -227,6 +258,52 @@ footer{padding:32px 0;color:var(--mute);border-top:1px solid var(--line);font-si
   </div>
 </div></section>
 
+<!-- ================= EPIC GAMES MYSTERY GAME (big banner) =================
+  HOW TO CHANGE IT
+  1) DAYS TO GO: type the days left in the box marked COUNTDOWN (the number inside <b>13</b>). Change it every time you upload the site.
+     On reveal day type  Today  instead of a number.
+  2) Edit the "Reveal:" date text to the real date and time.
+  3) GAME PICTURE: put a picture in the Images folder (tall shape, about 800 x 1000 pixels), then remove the arrow marks around the <img> line
+     inside the glowing frame. Until then the frame shows a big question mark.
+  4) WHEN THE GAME IS OUT: change  class="mystery"  to  class="mystery out"  on the next line. The countdown and question mark hide
+     by themselves and the "AFTER" parts show instead. Then edit the game name, text, picture and link.
+  5) To remove the banner later: delete everything from this comment to the closing </section> of the banner.
+-->
+<section id="mystery" class="mystery"><div class="wrap">
+  <div class="mbanner">
+    <div class="mtop">
+      <div class="mcontent">
+        <!-- BEFORE the reveal -->
+        <span class="mbadge pre">Epic Games Store · Mystery game</span>
+        <h2 class="pre">The Epic Mystery Games is almost here</h2>
+        <p class="pre">Epic's Free mystery game is BACK to the Epic Games Store. Check back here for its name and the steps to claim it When get reveled .</p>
+        <a class="btn pre" href="https://store.epicgames.com/en-US/free-games" target="_blank" rel="noopener">See Epic free games</a>
+        <!-- AFTER the reveal (shown when the section has class "mystery out") -->
+        <span class="mbadge post">Epic Games Store · Out now</span>
+        <h2 class="post">Game name here</h2>
+        <p class="post">Write one or two lines about the game and how long it is free.</p>
+        <a class="btn post" href="https://store.epicgames.com/en-US/free-games" target="_blank" rel="noopener">Claim it free</a>
+      </div>
+      <div class="mart">
+        <span class="mglow"></span>
+        <div class="mframe">
+          <span class="msticker">Coming Free</span>
+          <div class="minner">
+            <span class="mq">?</span>
+            <!-- GAME PICTURE: remove the arrow marks around the next line and match the file name -->
+            <img src="C:\Users\Satyaraj\Documents\My Website GAMEDROP\Images/epic-mystery-game.jpg" alt="Epic Games Store mystery game">
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- COUNTDOWN (static). The number and date below are a SAMPLE. Type the real days left and the real reveal time. -->
+    <div class="mcount pre">
+      <div class="boxes"><div class="box"><b>5</b><span>days to go</span></div></div>
+      <div class="mdate">Reveal: 10 Dec 2026 · 9:30 PM IST<small>IST</small></div>
+    </div>
+  </div>
+</div></section>
+
 <!-- ================= FREE GAMES ================= -->
 <section id="free" class="free-sec"><div class="wrap">
   <h2>Free games right now</h2>
@@ -236,23 +313,19 @@ footer{padding:32px 0;color:var(--mute);border-top:1px solid var(--line);font-si
   <div class="fgrid">    
 
     <article class="fcard keep x-bread&Fred" style="--h:340"><div class="fart"><img src="Images/strangeantiquities.jpg" alt="Your game cover art"> --><span class="fbadge">Free To Keep</span></div><div class="body">
-      <h3>Strange ANTIQUITIES</h3><p class="store">Epic Games Store · PC</p>
+      <h3>Strange ANTIQUITIE</h3><p class="store">Epic Games Store · PC</p>
       <p class="price"><s>₹639</s> Free</p><p class="free">Claim Before 10 Dec 2026 · 9:30 PM IST</p>
-      <details><summary>How to claim</summary><ol><li>Create a free Epic Games account if you do not have one.</li><li>Come back on the start date and open the store's Free Games section.</li><li>Click the game, then click "Get" and place the $0 order.</li><li>It stays in your library.</li></ol><a class="btn" href="https://store.epicgames.com/p/strange-antiquities-e37660" target="_blank" rel="noopener">Go to the store</a></details>
+      <details><summary>How to claim</summary><ol><li>Create a free Epic Games account if you do not have one.</li><li>Come back on the start date and open the store's Free Games section.</li><li>Click the game, then click "Get" and place the $0 order.</li><li>It stays in your library.</li></ol><a class="btn" href="https://store.epicgames.com/p/bread-and-fred-1db362" target="_blank" rel="noopener">Go to the store</a></details>
     </div></article>
 
-    <!-- <article class="fcard keep a tiny sticker tale" style="--h:340"><div class="fart"><img src="Images/atinystickertale.jpg" alt="Lonesome Village cover art"><span class="fbadge">Free to keep</span></div><div class="body">
-      <h3>A Tiny Sticker Tale</h3><p class="store">Epic Games Store · Mobile</p>
-      <p class="price"><s>₹139</s> Free</p><p class="free"> Claim Before 03/Dec/2026 . 9.30 PM IST </p>
-      <details><summary>How to claim</summary><ol><li>Open the store app on your phone.</li><li>Search for the game name.</li><li>Tap "Install". The price shows Free.</li><li>Open it from your home screen.</li></ol><a class="btn" href="https://store.epicgames.com/mobile/" target="_blank" rel="noopener">Go to the store</a></details>
-    </div></article> -->
-
+    
     <!-- UPCOMING FREE GAME (class "up"). Copy this block for every game that will be free soon. This one is a SAMPLE, replace or delete it. -->
-  <!--  <article class="fcard up x-strange antiquities" style="--h:270"><div class="fart"><img src="Images/strangeantiquities.jpg" alt="Your game cover art"><span class="fbadge">Coming Soon</span></div><div class="body">
+     <!-- <article class="fcard up x-strange antiquities" style="--h:270"><div class="fart"><img src="Images/strangeantiquities.jpg" alt="Your game cover art"><span class="fbadge">Coming Soon</span></div><div class="body">
       <h3>Strange ANTIQUITIES</h3><p class="store">Epic Games Store · PC</p>
       <p class="price"><s>₹639</s> Free</p><p class="free">Free from 03 Dec 2026 · 9:30 PM IST</p>
       <details><summary>How to claim (when it goes live)</summary><ol><li>Create a free Epic Games account if you do not have one.</li><li>Come back on the start date and open the store's Free Games section.</li><li>Click the game, then click "Get" and place the $0 order.</li><li>It stays in your library.</li></ol><a class="btn" href="https://store.epicgames.com/p/strange-antiquities-e37660" target="_blank" rel="noopener">Go to the store</a></details>
-    </div></article> -->
+    </div></article>
+-->
 
   </div>
 </div></section>
