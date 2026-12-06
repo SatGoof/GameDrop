@@ -304,8 +304,55 @@ footer{padding:32px 0;color:var(--mute);border-top:1px solid var(--line);font-si
   </div>
 </div></section>
 
+<!-- ================= Legion Gaming Community MYSTERY GAME (big banner) =================
+  HOW TO CHANGE IT
+  1) DAYS TO GO: type the days left in the box marked COUNTDOWN (the number inside <b>13</b>). Change it every time you upload the site.
+     On reveal day type  Today  instead of a number.
+  2) Edit the "Reveal:" date text to the real date and time.
+  3) GAME PICTURE: put a picture in the Images folder (tall shape, about 800 x 1000 pixels), then remove the arrow marks around the <img> line
+     inside the glowing frame. Until then the frame shows a big question mark.
+  4) WHEN THE GAME IS OUT: change  class="mystery"  to  class="mystery out"  on the next line. The countdown and question mark hide
+     by themselves and the "AFTER" parts show instead. Then edit the game name, text, picture and link.
+  5) To remove the banner later: delete everything from this comment to the closing </section> of the banner.
+-->
+<section id="mystery" class="mystery"><div class="wrap">
+  <div class="mbanner">
+    <div class="mtop">
+      <div class="mcontent">
+        <!-- BEFORE the reveal -->
+        <span class="mbadge pre">Legion Gaming Community· Mystery game</span>
+        <h2 class="pre">New Mystery Games Coming Soon From Legion gaming Community</h2>
+        <p class="pre"></p>
+        <a class="btn pre" href="https://gaming.lenovo.com/game-key-drops/post/mystery---game-key-drop-m8KkxDPIqdlf6mV" target="_blank" rel="noopener">See Legion Gamgin Community free games</a>
+        <!-- AFTER the reveal (shown when the section has class "mystery out") -->
+        <span class="mbadge post">Legion Gamgin Community · Out now</span>
+        <h2 class="post">Game name here</h2>
+        <p class="post">Write one or two lines about the game and how long it is free.</p>
+        <a class="btn post" href="https://gaming.lenovo.com/game-key-drops/post/mystery---game-key-drop-m8KkxDPIqdlf6mV" target="_blank" rel="noopener">Claim it free</a>
+      </div>
+      <div class="mart">
+        <span class="mglow"></span>
+        <div class="mframe">
+          <span class="msticker">Coming Free</span>
+          <div class="minner">
+            <span class="mq">?</span>
+            <!-- GAME PICTURE: remove the arrow marks around the next line and match the file name -->
+            <img src="Images/legion-gaming-community.jpg" alt="Epic Games Store mystery game">
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- COUNTDOWN (static). The number and date below are a SAMPLE. Type the real days left and the real reveal time. -->
+    <div class="mcount pre">
+      <div class="boxes"><div class="box"><b>17</b><span>days to go</span></div></div>
+      <div class="mdate">Reveal: 23 Dec 2026 · 10:30 PM PM IST<small>IST</small></div>
+    </div>
+  </div>
+</div></section>
+
 <!-- ================= FREE GAMES ================= -->
-<section id="free" class="free-sec"><div class="wrap">
+
+<section id="free"><div class="wrap"><div class="mbanner">
   <h2>Free games right now</h2>
   <p class="sub">Paid games that are free to keep for good, or free for a limited time. Tap "How to claim" for the steps. Remove a deal when it ends.</p>
   <input class="rad" type="radio" name="rf" id="f-all" checked><input class="rad" type="radio" name="rf" id="f-keep"><input class="rad" type="radio" name="rf" id="f-lim"><input class="rad" type="radio" name="rf" id="f-up">
@@ -328,7 +375,7 @@ footer{padding:32px 0;color:var(--mute);border-top:1px solid var(--line);font-si
 -->
 
   </div>
-</div></section>
+</div> </div></section>
 
 <!-- ================= SALES (the full list lives on its own page: sales.html) ================= -->
 <section id="sales" class="alt-bg"><div class="wrap">
@@ -462,6 +509,6 @@ footer{padding:32px 0;color:var(--mute);border-top:1px solid var(--line);font-si
 -->
 
 </main>
-<footer><div class="wrap">© 2026 GameDrop. Made with love for gamers.</div></footer>
+<footer><div class="wrap">© 2026 GameDrop. Made with love for gamers.    <a href="about.html" style="color:var(--cyan)">About</a></div></footer>
 </body>
 </html>
