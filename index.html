@@ -209,6 +209,30 @@ footer{padding:32px 0;color:var(--mute);border-top:1px solid var(--line);font-si
 .mdate{font-weight:700}
 .mdate small{display:block;color:var(--mute);font-weight:400}
 @media(max-width:800px){.mbanner{padding:24px}.mtop{grid-template-columns:1fr;gap:24px}.mart{order:-1}.mframe{width:min(68%,250px)}.mq{font-size:6.5rem}.mcount .box{min-width:64px}}
+/* Epic segment: free now + upcoming mystery game side by side */
+.mhead{margin-bottom:4px}
+.mhead h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:6px}
+.mhead p{color:#d8d0f5}
+.mduo{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.mpanel{display:grid;grid-template-columns:200px 1fr;gap:20px 24px;align-items:center;background:rgba(20,16,43,.6);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:26px;backdrop-filter:blur(6px)}
+.mpanel .mart{padding:8px}
+.mpanel .mframe{width:200px}
+.mpanel .mq{font-size:5.5rem}
+.mpanel .msticker{font-size:.85rem;padding:6px 12px}
+.mpanel h3{font-size:clamp(1.4rem,2.4vw,1.9rem);margin-bottom:8px}
+.mpanel .mcontent p{font-size:.95rem;margin-bottom:14px}
+.mpanel .mbadge{margin-bottom:12px}
+.mbadge.nowb{background:var(--cyan);color:#06201d}
+.mframe.now{transform:none;animation:none;background:linear-gradient(135deg,var(--cyan),var(--sun));box-shadow:0 20px 46px rgba(0,0,0,.5),0 0 40px rgba(77,225,210,.3)}
+.mframe.now .msticker{background:var(--cyan);color:#06201d}
+.mfoot{grid-column:1/-1;padding-top:18px;border-top:1px solid rgba(255,255,255,.12)}
+.mfoot .mcount{padding-top:0;border-top:0}
+.mclaim{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.mclaim b{font:800 1.3rem "Bricolage Grotesque",sans-serif;color:var(--sun)}
+.mclaim small{display:block;color:var(--mute);font-weight:400}
+.mprice s{color:var(--mute);margin-right:6px}
+@media(max-width:1000px){.mduo{grid-template-columns:1fr}}
+@media(max-width:560px){.mpanel{grid-template-columns:1fr;justify-items:center;text-align:center}.mfoot{width:100%}.mclaim,.mcount{justify-content:center}}
 /* ===== HIDE A GAME EVERYWHERE =====
    Every game card carries a tag like x-mark-of-the-deep. To hide that game in ALL sections at once,
    delete the slash-star at the start and the star-slash at the end of its line below. To show it again, put them back. */
@@ -258,48 +282,76 @@ footer{padding:32px 0;color:var(--mute);border-top:1px solid var(--line);font-si
   </div>
 </div></section>
 
-<!-- ================= EPIC GAMES MYSTERY GAME (big banner) =================
+<!-- ================= EPIC GAMES: FREE NOW + UPCOMING MYSTERY GAME (big banner) =================
+  This banner has TWO panels side by side: LEFT = the game that is free right now, RIGHT = the next mystery game.
   HOW TO CHANGE IT
-  1) DAYS TO GO: type the days left in the box marked COUNTDOWN (the number inside <b>13</b>). Change it every time you upload the site.
-     On reveal day type  Today  instead of a number.
-  2) Edit the "Reveal:" date text to the real date and time.
-  3) GAME PICTURE: put a picture in the Images folder (tall shape, about 800 x 1000 pixels), then remove the arrow marks around the <img> line
-     inside the glowing frame. Until then the frame shows a big question mark.
-  4) WHEN THE GAME IS OUT: change  class="mystery"  to  class="mystery out"  on the next line. The countdown and question mark hide
-     by themselves and the "AFTER" parts show instead. Then edit the game name, text, picture and link.
-  5) To remove the banner later: delete everything from this comment to the closing </section> of the banner.
+  1) LEFT panel (FREE NOW): edit the game name, the text, the price, the "Claim before" date and the button link.
+     Picture: put it in the Images folder (name it like the <img src="..."> line) and match the name.
+  2) RIGHT panel (UPCOMING MYSTERY): edit the "days to go" number (change it every time you upload the site) and the "Reveal:" date and time.
+     On reveal day type  Today  instead of a number. Picture: same idea, match the file name.
+  3) WHEN THE MYSTERY GAME IS REVEALED: copy its name, text, picture and link into the LEFT (free now) panel,
+     then put the next reveal date in the RIGHT panel (or delete the whole right panel if no new mystery game is announced).
+  4) To remove the banner later: delete everything from this comment to the closing </section> of the banner.
 -->
 <section id="mystery" class="mystery"><div class="wrap">
   <div class="mbanner">
-    <div class="mtop">
-      <div class="mcontent">
-        <!-- BEFORE the reveal -->
-        <span class="mbadge pre">Epic Games Store · Mystery game</span>
-        <h2 class="pre">The Epic Mystery Games is almost here</h2>
-        <p class="pre">Epic's Free mystery game is BACK to the Epic Games Store. Check back here for its name and the steps to claim it When get reveled .</p>
-        <a class="btn pre" href="https://store.epicgames.com/en-US/free-games" target="_blank" rel="noopener">See Epic free games</a>
-        <!-- AFTER the reveal (shown when the section has class "mystery out") -->
-        <span class="mbadge post">Epic Games Store · Out now</span>
-        <h2 class="post">Game name here</h2>
-        <p class="post">Write one or two lines about the game and how long it is free.</p>
-        <a class="btn post" href="https://store.epicgames.com/en-US/free-games" target="_blank" rel="noopener">Claim it free</a>
+    <div class="mhead">
+      <h2>Epic Games free mystery games</h2>
+      <p>What is free on the Epic Games Store right now, and what is coming next.</p>
+    </div>
+    <div class="mduo">
+
+      <!-- ===== LEFT PANEL: FREE NOW ===== -->
+      <div class="mpanel">
+        <div class="mart">
+          <div class="mframe now">
+            <span class="msticker">Free now</span>
+            <div class="minner">
+              <span class="mq">&#10003;</span>
+              <!-- GAME PICTURE (free now): match the file name in your Images folder -->
+              <img src="Images/strangeantiquities.jpg" alt="Strange Antiquities cover art">
+            </div>
+          </div>
+        </div>
+        <div class="mcontent">
+          <span class="mbadge nowb">Free now on Epic</span>
+          <h3>Skull and Bones Deluxe Edition</h3>
+          <p class="mprice"><s>₹1,649</s> Free to keep on PC. Add it to your library before the deadline.</p>
+          <a class="btn" href="https://store.epicgames.com/en-US/free-games" target="_blank" rel="noopener">Claim it free</a>
+        </div>
+        <div class="mfoot">
+          <div class="mclaim"><b>Claim before</b><span>17 Dec 2026 · 9:30 PM IST<small>IST</small></span></div>
+        </div>
       </div>
-      <div class="mart">
-        <span class="mglow"></span>
-        <div class="mframe">
-          <span class="msticker">Coming Free</span>
-          <div class="minner">
-            <span class="mq">?</span>
-            <!-- GAME PICTURE: remove the arrow marks around the next line and match the file name -->
-            <img src="Images/epic-mystery-game.jpg" alt="Epic Games Store mystery game">
+
+      <!-- ===== RIGHT PANEL: UPCOMING MYSTERY GAME ===== -->
+      <div class="mpanel">
+        <div class="mart">
+          <span class="mglow"></span>
+          <div class="mframe">
+            <span class="msticker">Coming Free</span>
+            <div class="minner">
+              <span class="mq">?</span>
+              <!-- GAME PICTURE (mystery game): match the file name in your Images folder -->
+              <img src="Images/epic-mystery-game.jpg" alt="Epic Games Store mystery game">
+            </div>
+          </div>
+        </div>
+        <div class="mcontent">
+          <span class="mbadge">Upcoming mystery game</span>
+          <h3>The next Epic mystery game is almost here</h3>
+          <p>Epic's free mystery game is coming back to the Epic Games Store. Check back here for its name and the steps to claim it once it is revealed.</p>
+          <a class="btn" href="https://store.epicgames.com/en-US/free-games" target="_blank" rel="noopener">See Epic free games</a>
+        </div>
+        <div class="mfoot">
+          <!-- COUNTDOWN (static). Type the real days left and the real reveal time. -->
+          <div class="mcount">
+            <div class="boxes"><div class="box"><b>5</b><span>days to go</span></div></div>
+            <div class="mdate">Reveal: 17 Dec 2026 · 9:30 PM IST<small>IST</small></div>
           </div>
         </div>
       </div>
-    </div>
-    <!-- COUNTDOWN (static). The number and date below are a SAMPLE. Type the real days left and the real reveal time. -->
-    <div class="mcount pre">
-      <div class="boxes"><div class="box"><b>5</b><span>days to go</span></div></div>
-      <div class="mdate">Reveal: 10 Dec 2026 · 9:30 PM IST<small>IST</small></div>
+
     </div>
   </div>
 </div></section>
@@ -315,7 +367,7 @@ footer{padding:32px 0;color:var(--mute);border-top:1px solid var(--line);font-si
      by themselves and the "AFTER" parts show instead. Then edit the game name, text, picture and link.
   5) To remove the banner later: delete everything from this comment to the closing </section> of the banner.
 -->
-<section id="mystery" class="mystery"><div class="wrap">
+<section id="legion" class="mystery"><div class="wrap">
   <div class="mbanner">
     <div class="mtop">
       <div class="mcontent">
@@ -359,9 +411,9 @@ footer{padding:32px 0;color:var(--mute);border-top:1px solid var(--line);font-si
   <div class="bar"><label for="f-all">All</label><label for="f-keep">Free to keep</label><label for="f-lim">Limited time</label><label for="f-up">Upcoming</label></div>
   <div class="fgrid">    
 
-    <article class="fcard keep x-bread&Fred" style="--h:340"><div class="fart"><img src="Images/strangeantiquities.jpg" alt="Your game cover art"> --><span class="fbadge">Free To Keep</span></div><div class="body">
-      <h3>Strange ANTIQUITIE</h3><p class="store">Epic Games Store · PC</p>
-      <p class="price"><s>₹639</s> Free</p><p class="free">Claim Before 10 Dec 2026 · 9:30 PM IST</p>
+    <article class="fcard keep x-bread&Fred" style="--h:340"><div class="fart"><img src="Images/strangeantiquities.jpg" alt="Your game cover art"><span class="fbadge">Free To Keep</span></div><div class="body">
+      <h3>Skull And Bones</h3><p class="store">Epic Games Store · PC</p>
+      <p class="price"><s>₹1,649</s> Free</p><p class="free">Claim Before 17 Dec 2026 · 9:30 PM IST</p>
       <details><summary>How to claim</summary><ol><li>Create a free Epic Games account if you do not have one.</li><li>Come back on the start date and open the store's Free Games section.</li><li>Click the game, then click "Get" and place the $0 order.</li><li>It stays in your library.</li></ol><a class="btn" href="https://store.epicgames.com/p/bread-and-fred-1db362" target="_blank" rel="noopener">Go to the store</a></details>
     </div></article>
 
