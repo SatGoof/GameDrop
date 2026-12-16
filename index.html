@@ -233,7 +233,7 @@ footer{padding:32px 0;color:var(--mute);border-top:1px solid var(--line);font-si
 .mprice s{color:var(--mute);margin-right:6px}
 @media(max-width:1000px){.mduo{grid-template-columns:1fr}}
 @media(max-width:560px){.mpanel{grid-template-columns:1fr;justify-items:center;text-align:center}.mfoot{width:100%}.mclaim,.mcount{justify-content:center}}
-/* ===== HIDE A GAME EVERYWHERE =====
+.tickwrap{flex:1 1 280px;min-width:240px;max-width:440px}/* ===== HIDE A GAME EVERYWHERE =====
    Every game card carries a tag like x-mark-of-the-deep. To hide that game in ALL sections at once,
    delete the slash-star at the start and the star-slash at the end of its line below. To show it again, put them back. */
 /* .x-block-party{display:none!important} */
@@ -345,7 +345,9 @@ footer{padding:32px 0;color:var(--mute);border-top:1px solid var(--line);font-si
         <div class="mfoot">
           <!-- COUNTDOWN (static). Type the real days left and the real reveal time. -->
           <div class="mcount">
-            <div class="boxes"><div class="box"><b>1</b><span>days to go</span></div></div>
+            <div class="tickwrap">
+<script>(function(d, s, id) { var js, pjs = d.getElementsByTagName(s)[0]; if (d.getElementById(id)) return; js = d.createElement(s); js.id = id; js.src = "//www.tickcounter.com/static/js/loader.js"; pjs.parentNode.insertBefore(js, pjs); }(document, "script", "tickcounter-sdk"));</script><a data-type="countdown" data-id="12756903" class="tickcounter" style="display:block; left:0; width:100%; height:0; position:relative; padding-bottom:25%; margin:0 auto;" title="Mystery game reveal" href="//www.tickcounter.com/">Mystery game reveal</a>
+</div>
             <div class="mdate">Reveal: 17 Dec 2026 · 9:30 PM IST<small>IST</small></div>
           </div>
         </div>
