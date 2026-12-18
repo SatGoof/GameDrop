@@ -80,9 +80,9 @@ footer{padding:32px 0;color:var(--mute);border-top:1px solid var(--line);font-si
 </head>
 <body>
 <!--
-  HOW TO EDIT THIS PAGE: copy a whole card (from <article ...> to </article>), paste it under the last card, then change only the words.
-  A card's class (st-steam, st-epic, st-ps, st-xbox, st-nin, st-mobile) decides which store tab shows it.
-  To add a game picture: remove the arrow marks around the <img> line and match the file name in the Images folder.
+  THIS PAGE IS BUILT AUTOMATICALLY. Do not add games here.
+  Edit the file  deals.csv  (or your Google Sheet) instead. The build script fills the cards in at the place marked DEALS below,
+  hides sales that have ended, and writes the "Last updated" date.
 -->
 <header><div class="wrap">
   <a class="logo" href="index.html">Game<b>Drop</b><h1 style="font-size: 15px;font-family: Times New Roman;">Beta</h1></a>
@@ -94,481 +94,572 @@ footer{padding:32px 0;color:var(--mute);border-top:1px solid var(--line);font-si
   <a class="back" href="index.html">← Back to home</a>
   <h2>Game sales</h2>
   <p class="sub">The best discounts right now. Pick a store to filter. Remove a deal when its sale ends.</p>
-  <p class="updated">Last updated: 25 Nov 2026</p>
+  <p class="updated">Last updated: 18 Dec 2026</p>
 </div></section>
 
 <section><div class="wrap salepage">
   <input class="rad" type="radio" name="rs" id="s-all" checked><input class="rad" type="radio" name="rs" id="s-steam"><input class="rad" type="radio" name="rs" id="s-epic"><input class="rad" type="radio" name="rs" id="s-eneba"><input class="rad" type="radio" name="rs" id="s-ps"><input class="rad" type="radio" name="rs" id="s-xbox"><input class="rad" type="radio" name="rs" id="s-nin"><input class="rad" type="radio" name="rs" id="s-mobile">
   <div class="bar"><span class="barlbl">Store:</span><label for="s-all">All</label><label for="s-steam">Steam</label><label for="s-epic">Epic Games</label><label for="s-eneba">Eneba</label><label for="s-ps">PlayStation</label><label for="s-xbox">Xbox</label><label for="s-nin">Nintendo</label><label for="s-mobile">Mobile</label><div class="sortbox"><span>Sort by</span><select id="sortsel" aria-label="Sort by price"><option value="def">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div></div>
   <div class="salegrid">
+    <article class="sale st-steam x-elden-ring" style="--h:169;--p:2339;--o:1">
+      <div class="sart"><span class="pct">35%</span></div>
+      <div class="body">
+        <h3>Elden Ring</h3>
+        <p class="sprice"><s>₹3,599</s><b>₹2,339</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/1245620/ELDEN_RING/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <!-- ==== HOW TO FIND A GAME IN THIS FILE ====
-         The games are kept in 3 groups below. Press Ctrl+F and search:  STEAM GAMES   or   EPIC GAMES   or   ENEBA GAMES
-         (or search a game's name). The page itself looks the same as before: the groups only keep the code tidy.
-         --p = sale price in whole rupees (used by the Sort menu). --o = the game's place in the "Featured" order;
-         a card with no --o goes to the end. To add a game, copy a whole card into the right group. -->
+    <article class="sale st-steam x-silent-hill-2" style="--h:140;--p:699;--o:2">
+      <div class="sart"><span class="pct">72%</span></div>
+      <div class="body">
+        <h3>Silent Hill 2</h3>
+        <p class="sprice"><s>₹2,496</s><b>₹699</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/2124490/SILENT_HILL_2/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <!-- ##################################################################
-         STEAM GAMES (24)   <- search for "STEAM GAMES" to jump here
-         ################################################################## -->
+    <article class="sale st-steam x-stardew-valley" style="--h:20;--p:287;--o:3">
+      <div class="sart"><span class="pct">40%</span></div>
+      <div class="body">
+        <h3>Stardew Valley</h3>
+        <p class="sprice"><s>₹479</s><b>₹287</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/413150/Stardew_Valley/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <!-- Switched off by you (delete the arrow marks to bring it back): -->
-    <!-- <article class="sale st-steam x-it-takes-two" style="--h:330;--p:439">
-      <div class="sart"><img src="Images/ittakestwo.jpg" alt="It Takes Two cover art"><span class="pct">-80%</span></div>
+    <article class="sale st-steam x-battlefield-6" style="--h:207;--p:999;--o:4">
+      <div class="sart"><span class="pct">75%</span></div>
+      <div class="body">
+        <h3>Battlefield 6</h3>
+        <p class="sprice"><s>₹3,999</s><b>₹999</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/2807960/Battlefield_6/?snr=1_4_seasonalsale__651" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-grand-theft-auto-v-enhanced" style="--h:248;--p:1249;--o:5">
+      <div class="sart"><span class="pct">50%</span></div>
+      <div class="body">
+        <h3>Grand Theft Auto V Enhanced</h3>
+        <p class="sprice"><s>₹2,499</s><b>₹1,249</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/?snr=1_4_seasonalsale__651" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-arc-raiders" style="--h:57;--p:1295;--o:6">
+      <div class="sart"><span class="pct">50%</span></div>
+      <div class="body">
+        <h3>ARC Raiders</h3>
+        <p class="sprice"><s>₹2,590</s><b>₹1,295</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/1808500/ARC_Raiders/?snr=1_4_seasonalsale__651" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-fc27" style="--h:162;--p:1599;--o:7">
+      <div class="sart"><span class="pct">60%</span></div>
+      <div class="body">
+        <h3>FC27</h3>
+        <p class="sprice"><s>₹3,999</s><b>₹1,599</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/4080220/EA_SPORTS_FC_27/?snr=1_4_seasonalsale__651" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-crimson-desert-enhanced" style="--h:234;--p:3599;--o:8">
+      <div class="sart"><span class="pct">20%</span></div>
+      <div class="body">
+        <h3>Crimson Desert Enhanced</h3>
+        <p class="sprice"><s>₹4,499</s><b>₹3,599</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/3321460/Crimson_Desert_Enhanced/?snr=1_4_seasonalsale__651" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-fallout-76" style="--h:301;--p:499;--o:9">
+      <div class="sart"><span class="pct">80%</span></div>
+      <div class="body">
+        <h3>Fallout 76</h3>
+        <p class="sprice"><s>₹2,499</s><b>₹499</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/1151340/Fallout_76/?snr=1_4_seasonalsale__651" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-planet-zoo-2" style="--h:336;--p:2039;--o:10">
+      <div class="sart"><span class="pct">20%</span></div>
+      <div class="body">
+        <h3>Planet Zoo 2</h3>
+        <p class="sprice"><s>₹2,549</s><b>₹2,039</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/3219030/Planet_Zoo_2/?snr=1_4_seasonalsale__651" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-star-wars-galactic-racer" style="--h:247;--p:1959;--o:11">
+      <div class="sart"><span class="pct">30%</span></div>
+      <div class="body">
+        <h3>Star Wars Galactic Racer</h3>
+        <p class="sprice"><s>₹2,799</s><b>₹1,959</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/4078430/STAR_WARS_Galactic_Racer/?snr=1_4_seasonalsale__651" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-balduurs-gate" style="--h:176;--p:1949;--o:12">
+      <div class="sart"><span class="pct">35%</span></div>
+      <div class="body">
+        <h3>Balduur&#x27;s Gate</h3>
+        <p class="sprice"><s>₹2,999</s><b>₹1,949</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/1086940/Baldurs_Gate_3/?snr=1_4_seasonalsale__651" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-red-dead-redemtion-2" style="--h:245;--p:1249;--o:13">
+      <div class="sart"><span class="pct">75%</span></div>
+      <div class="body">
+        <h3>Red Dead Redemtion 2</h3>
+        <p class="sprice"><s>₹4,999</s><b>₹1,249</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/1174180/Red_Dead_Redemption_2/?snr=1_4_seasonalsale__651" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-resident-evil-requiem" style="--h:128;--p:2507;--o:14">
+      <div class="sart"><span class="pct">43%</span></div>
+      <div class="body">
+        <h3>Resident Evil Requiem</h3>
+        <p class="sprice"><s>₹4,399</s><b>₹2,507</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/3764200/Resident_Evil_Requiem/?snr=1_4_seasonalsale__651" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-dead-by-daylight" style="--h:157;--p:463;--o:15">
+      <div class="sart"><span class="pct">60%</span></div>
+      <div class="body">
+        <h3>Dead by Daylight</h3>
+        <p class="sprice"><s>₹1,159</s><b>₹463</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/381210/Dead_by_Daylight/?snr=1_4_seasonalsale__651" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-euro-truck-simulator-2" style="--h:121;--p:242;--o:16">
+      <div class="sart"><span class="pct">75%</span></div>
+      <div class="body">
+        <h3>Euro Truck Simulator 2</h3>
+        <p class="sprice"><s>₹970</s><b>₹242</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/?snr=1_4_seasonalsale__651" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-cyberpunk-277" style="--h:248;--p:899;--o:17">
+      <div class="sart"><span class="pct">70%</span></div>
+      <div class="body">
+        <h3>Cyberpunk 277</h3>
+        <p class="sprice"><s>₹2,999</s><b>₹899</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/1091500/Cyberpunk_2077/?snr=1_4_seasonalsale__651" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-007-firstlight" style="--h:348;--p:1749;--o:18">
+      <div class="sart"><span class="pct">50%</span></div>
+      <div class="body">
+        <h3>007 Firstlight</h3>
+        <p class="sprice"><s>₹3,499</s><b>₹1,749</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/3768760/007_First_Light/?snr=1_4_seasonalsale__651" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-astroneer" style="--h:223;--p:149;--o:19">
+      <div class="sart"><span class="pct">90%</span></div>
+      <div class="body">
+        <h3>Astroneer</h3>
+        <p class="sprice"><s>₹1,499</s><b>₹149</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/361420/ASTRONEER/?snr=1_4_seasonalsale__635" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-alan-wake" style="--h:197;--p:99;--o:20">
+      <div class="sart"><span class="pct">90%</span></div>
+      <div class="body">
+        <h3>Alan Wake</h3>
+        <p class="sprice"><s>₹690</s><b>₹99</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/108710/Alan_Wake/?snr=1_4_seasonalsale__635" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-police-simulator" style="--h:341;--p:130;--o:21">
+      <div class="sart"><span class="pct">90%</span></div>
+      <div class="body">
+        <h3>Police Simulator</h3>
+        <p class="sprice"><s>₹1,300</s><b>₹130</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/997010/Police_Simulator_Patrol_Officers/?snr=1_4_seasonalsale__635" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-wolfenstein-ii-the-new-colossus" style="--h:250;--p:279;--o:22">
+      <div class="sart"><span class="pct">92%</span></div>
+      <div class="body">
+        <h3>Wolfenstein II The New Colossus</h3>
+        <p class="sprice"><s>₹3,499</s><b>₹279</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/612880/Wolfenstein_II_The_New_Colossus/?snr=1_4_seasonalsale__635" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-yakuza-kiwami" style="--h:196;--p:149;--o:23">
+      <div class="sart"><span class="pct">90%</span></div>
+      <div class="body">
+        <h3>Yakuza Kiwami</h3>
+        <p class="sprice"><s>₹1,499</s><b>₹149</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/3717330/Yakuza_Kiwami/?snr=1_4_seasonalsale__635" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-dying-light-2-stay-human-reloaded-edition" style="--h:37;--p:299;--o:24">
+      <div class="sart"><span class="pct">90%</span></div>
+      <div class="body">
+        <h3>Dying Light 2 Stay Human Reloaded Edition</h3>
+        <p class="sprice"><s>₹2,999</s><b>₹299</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/534380/Dying_Light_2_Stay_Human_Reloaded_Edition/?snr=1_4_seasonalsale__635" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-mortal-kombat-11" style="--h:77;--p:269;--o:25">
+      <div class="sart"><span class="pct">90%</span></div>
+      <div class="body">
+        <h3>Mortal Kombat 11</h3>
+        <p class="sprice"><s>₹2,699</s><b>₹269</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/976310/Mortal_Kombat_11/?snr=1_4_seasonalsale__2401" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-little-nightmares-iii" style="--h:81;--p:1249;--o:26">
+      <div class="sart"><span class="pct">50%</span></div>
+      <div class="body">
+        <h3>Little Nightmares III</h3>
+        <p class="sprice"><s>₹2,499</s><b>₹1,249</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em></p>
+        <a class="btn" href="https://store.steampowered.com/app/1392860/Little_Nightmares_III/?snr=1_4_seasonalsale__2401" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-little-nightmares-ii" style="--h:156;--p:659;--o:27">
+      <div class="sart"><span class="pct">67%</span></div>
+      <div class="body">
+        <h3>Little Nightmares II</h3>
+        <p class="sprice"><s>₹1,999</s><b>₹659</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/860510/Little_Nightmares_II/?snr=1_4_seasonalsale__2401" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-fallout-4" style="--h:352;--p:249;--o:28">
+      <div class="sart"><span class="pct">75%</span></div>
+      <div class="body">
+        <h3>Fallout 4</h3>
+        <p class="sprice"><s>₹999</s><b>₹249</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em></p>
+        <a class="btn" href="https://store.steampowered.com/app/377160/Fallout_4/?snr=1_4_seasonalsale__2514" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-mass-effet-legendry-edition" style="--h:143;--p:299;--o:29">
+      <div class="sart"><span class="pct">90%</span></div>
+      <div class="body">
+        <h3>Mass Effet Legendry Edition</h3>
+        <p class="sprice"><s>₹2,999</s><b>₹299</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em></p>
+        <a class="btn" href="https://store.steampowered.com/app/1328670/Mass_Effect_Legendary_Edition/?snr=1_4_seasonalsale__2514" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-black-myth-wukong" style="--h:132;--p:2519;--o:30">
+      <div class="sart"><span class="pct">30%</span></div>
+      <div class="body">
+        <h3>Black Myth Wukong</h3>
+        <p class="sprice"><s>₹3,599</s><b>₹2,519</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/2358720/Black_Myth_Wukong/?snr=1_4_seasonalsale__646" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-dying-light-essentials-edition" style="--h:197;--p:134;--o:31">
+      <div class="sart"><span class="pct">90%</span></div>
+      <div class="body">
+        <h3>Dying Light Essentials Edition</h3>
+        <p class="sprice"><s>₹1,349</s><b>₹134</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/239140/Dying_Light/?snr=1_4_seasonalsale__646" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-god-of-war" style="--h:119;--p:1319;--o:32">
+      <div class="sart"><span class="pct">60%</span></div>
+      <div class="body">
+        <h3>God of War</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹1,319</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/1593500/God_of_War/?snr=1_4_seasonalsale__646" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-planet-crafter" style="--h:64;--p:550;--o:33">
+      <div class="sart"><span class="pct">50%</span></div>
+      <div class="body">
+        <h3>Planet Crafter</h3>
+        <p class="sprice"><s>₹1,100</s><b>₹550</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em></p>
+        <a class="btn" href="https://store.steampowered.com/app/1284190/The_Planet_Crafter/?snr=1_4_seasonalsale__646" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-raft" style="--h:33;--p:613;--o:34">
+      <div class="sart"><span class="pct">33%</span></div>
+      <div class="body">
+        <h3>Raft</h3>
+        <p class="sprice"><s>₹915</s><b>₹613</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em></p>
+        <a class="btn" href="https://store.steampowered.com/app/648800/Raft/?snr=1_4_seasonalsale__646" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-it-takes-two" style="--h:221;--p:439;--o:35">
+      <div class="sart"><span class="pct">80%</span></div>
       <div class="body">
         <h3>It Takes Two</h3>
         <p class="sprice"><s>₹2,199</s><b>₹439</b></p>
-        <p class="sinfo">Steam · <em>Ends 3 Dec</em> · Lowest price ever</p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
         <a class="btn" href="https://store.steampowered.com/app/1426210/It_Takes_Two/" target="_blank" rel="noopener">View deal</a>
-      </div> 
-	</article> -->
-<article class="sale st-steam x-it-takes-two" style="--h:330;--p:200">
-      <div class="sart"><img src="Images/Sales Images/bioshock.jpg" alt="It Takes Two cover art"><span class="pct">-80%</span></div>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-a-way-out" style="--h:76;--p:149;--o:36">
+      <div class="sart"><span class="pct">90%</span></div>
       <div class="body">
-        <h3>Bioshock</h3>
-        <p class="sprice"><s>₹999</s><b>₹200</b></p>
-        <p class="sinfo">Steam · <em>Ends 16 Dec</em> · Lowest price ever</p>
-        <a class="btn" href="https://store.steampowered.com/app/1426210/It_Takes_Two/" target="_blank" rel="noopener">View deal</a>
-      </div> 
-	</article>
-<article class="sale st-steam x-it-takes-two" style="--h:330;--p:100">
-      <div class="sart"><img src="Images/Sales Images/bioshock2.jpg" alt="It Takes Two cover art"><span class="pct">-90%</span></div>
+        <h3>A Way Out</h3>
+        <p class="sprice"><s>₹1,499</s><b>₹149</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em></p>
+        <a class="btn" href="https://store.steampowered.com/app/1222700/A_Way_Out/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-split-fiction" style="--h:233;--p:1499;--o:37">
+      <div class="sart"><span class="pct">40%</span></div>
       <div class="body">
-        <h3>Bioshock 2</h3>
-        <p class="sprice"><s>₹999</s><b>₹100</b></p>
-        <p class="sinfo">Steam · <em>Ends 16 Dec</em> · Lowest price ever</p>
-        <a class="btn" href="https://store.steampowered.com/app/1426210/It_Takes_Two/" target="_blank" rel="noopener">View deal</a>
-      </div> 
-	</article>
-<article class="sale st-steam x-it-takes-two" style="--h:330;--p:350">
-      <div class="sart"><img src="Images/Sales Images/BioshockI.jpg" alt="It Takes Two cover art"><span class="pct">-65%</span></div>
+        <h3>Split Fiction</h3>
+        <p class="sprice"><s>₹2,499</s><b>₹1,499</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em></p>
+        <a class="btn" href="https://store.steampowered.com/app/2001120/Split_Fiction/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-sekiro-shadows-die-twice-goty-edition" style="--h:228;--p:2498;--o:38">
+      <div class="sart"><span class="pct">50%</span></div>
       <div class="body">
-        <h3>Bioshock Infinite</h3>
-        <p class="sprice"><s>₹999</s><b>₹350</b></p>
-        <p class="sinfo">Steam · <em>Ends 16 Dec</em> · Lowest price ever</p>
-        <a class="btn" href="https://store.steampowered.com/app/1426210/It_Takes_Two/" target="_blank" rel="noopener">View deal</a>
-      </div> 
-	</article>
-<article class="sale st-steam x-it-takes-two" style="--h:330;--p:377">
-      <div class="sart"><img src="Images/Sales Images/bioshock-legacy-collection-discover.webp" alt="It Takes Two cover art"><span class="pct">-87%</span></div>
+        <h3>Sekiro: Shadows Die Twice GOTY Edition</h3>
+        <p class="sprice"><s>₹4,997</s><b>₹2,498</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em> · Lowest price ever</p>
+        <a class="btn" href="https://store.steampowered.com/app/814380/Sekiro_Shadows_Die_Twice_GOTY_Edition?snr=1_25_4__318" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-steam x-the-quarry" style="--h:34;--p:329;--o:39">
+      <div class="sart"><span class="pct">90%</span></div>
       <div class="body">
-        <h3>Bioshock Legacy Collection</h3>
-        <p class="sprice"><s>₹2,997</s><b>₹377</b></p>
-        <p class="sinfo">Steam · <em>Ends 16 Dec</em> · Lowest price ever</p>
-        <a class="btn" href="https://store.steampowered.com/app/1426210/It_Takes_Two/" target="_blank" rel="noopener">View deal</a>
-      </div> 
-	</article>
+        <h3>The Quarry</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹329</b></p>
+        <p class="sinfo">Steam · <em>Ends 4 Jan</em></p>
+        <a class="btn" href="https://store.steampowered.com/app/1577120/The_Quarry?snr=1_25_4__318" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <article class="sale st-steam x-007-first-light" style="--h:213;--p:2000;--o:1">
-        <div class="sart"><img src="Images/Sales Images/007.avif" alt="007 First Light cover art"><span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>007 First Light Deluxe Edition</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹2,000</b></p>
-          <p class="sinfo">Steam · <em>Ends 16 Dec</em> · Lowest price ever</p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-	<article class="sale st-steam dead-cells" style="--h:213;--p:314;--o:1">
-        <div class="sart"><img src="Images/Sales Images/deadcells.jpg" alt="007 First Light cover art"><span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Dead Cells</h3>
-          <p class="sprice"><s>₹629</s><b>₹314</b></p>
-          <p class="sinfo">Steam · <em>Ends 17 Dec</em> · Lowest price ever</p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-
-	<article class="sale st-steam x-dead-space" style="--h:139;--p:299;--o:14">
-        <div class="sart"><img src="Images/Sales Images/ACV.jpg" alt="Dead Space cover art"><span class="pct">-90%</span></div>
-        <div class="body">
-          <h3>Assassin's Creed Valhalla</h3>
-          <p class="sprice"><s>₹2,999</s><b>₹299</b></p>
-          <p class="sinfo">Steam · <em>Ends 17 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-	
-		<article class="sale st-steam x-dead-space" style="--h:139;--p:749;--o:14">
-        <div class="sart"><img src="Images/Sales Images/assassins-creed-mirage.jpg" alt="Dead Space cover art"> <span class="pct">-70%</span></div>
-        <div class="body">
-          <h3>Assassin's Creed Mirage</h3>
-          <p class="sprice"><s>₹2,499</s><b>₹749</b></p>
-          <p class="sinfo">Steam · <em>Ends 17 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>    
-	
-<article class="sale st-steam x-dead-space" style="--h:139;--p:749;--o:14">
-        <div class="sart"> <img src="Images/Sales Images/assassin-s-creed-odyssey.jpg" alt="Dead Space cover art"> <span class="pct">-70%</span></div>
-        <div class="body">
-          <h3>Assassin's Creed Odyssey</h3>
-          <p class="sprice"><s>₹2,499</s><b>₹749</b></p>
-          <p class="sinfo">Steam · <em>Ends 17 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article> 
-<article class="sale st-steam x-dead-space" style="--h:139;--p:449;--o:14">
-        <div class="sart"><img src="Images/Sales Images/ACO.png" alt="Dead Space cover art"><span class="pct">-85%</span></div>
-        <div class="body">
-          <h3>Assassin's Creed Origins</h3>
-          <p class="sprice"><s>₹2,999</s><b>₹449</b></p>
-          <p class="sinfo">Steam · <em>Ends 17 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-
-	<article class="sale st-steam x-dead-space" style="--h:139;--p:187;--o:14">
-        <div class="sart"><img src="Images/Sales Images/ACB.jpg" alt="Dead Space cover art"><span class="pct">-75%</span></div>
-        <div class="body">
-          <h3>Assassin's Creed Brotherhood</h3>
-          <p class="sprice"><s>₹749</s><b>₹187</b></p>
-          <p class="sinfo">Steam · <em>Ends 17 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-
-	<article class="sale st-steam x-dead-space" style="--h:139;--p:124;--o:14">
-        <div class="sart"> <img src="Images/Sales Images/AC2.jpg" alt="Dead Space cover art"><span class="pct">-75%</span></div>
-        <div class="body">
-          <h3>Assassin's Creed II</h3>
-          <p class="sprice"><s>₹499</s><b>₹124</b></p>
-          <p class="sinfo">Steam · <em>Ends 17 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-
-        <article class="sale st-steam x-dead-space" style="--h:139;--p:599;--o:14">
-        <div class="sart"><img src="Images/Sales Images/DBD.jpg" alt="Dead Space cover art"><span class="pct">-80%</span></div>
-        <div class="body">
-          <h3>Dead by Daylight</h3>
-          <p class="sprice"><s>₹2,999</s><b>₹599</b></p>
-          <p class="sinfo">Steam · <em>Ends 17 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>  
-	<article class="sale st-steam x-dead-space" style="--h:139;--p:1249;--o:14">
-        <div class="sart"> <img src="Images/Sales Images/GTAV.jpg" alt="Dead Space cover art"><span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Grand Theft Auto V </h3>
-          <p class="sprice"><s>₹2,499</s><b>₹1,249</b></p>
-          <p class="sinfo">Steam · <em>Ends 17 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>     
-
-    <article class="sale st-steam x-fallout-4" style="--h:352;--p:499;--o:18">
-        <div class="sart"> <img src="Images/Sales Images/fallout-76.avif" alt="Fallout 4 ,cover art"><span class="pct">-80%</span></div>
-        <div class="body">
-          <h3>Fallout 76</h3>
-          <p class="sprice"><s>₹2,499</s><b>₹499</b></p>
-          <p class="sinfo">Steam · <em>Ends 16 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>    
-    <article class="sale st-steam x-fallout-4" style="--h:352;--p:910;--o:18">
-        <div class="sart"><img src="Images/Sales Images/palworld.jpg" alt="Fallout 4 ,cover art"><span class="pct">-30%</span></div>
-        <div class="body">
-          <h3>Palworld</h3>
-          <p class="sprice"><s>₹1,300</s><b>₹910</b></p>
-          <p class="sinfo">Steam · <em>Ends 16 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-
-    <article class="sale st-steam x-prince-of-persia-the-sands-of-time" style="--h:30;--p:839;--o:34">
-        <div class="sart"><img src="Images/Sales Images/poptlc.avif" alt="Prince of Persia: The Sands of Time ,cover art"><span class="pct">-60%</span></div>
-        <div class="body">
-          <h3>Prince of Persia: The Lost Crown Standard Edition</h3>
-          <p class="sprice"><s>₹2,099</s><b>₹839</b></p>
-          <p class="sinfo">Steam · <em>Ends 3 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-  
-    <article class="sale st-steam x-prince-of-persia-the-sands-of-time" style="--h:30;--p:79;--o:34">
-        <div class="sart"><img src="Images/Sales Images/Overcooked-Banner.avif" alt="Prince of Persia: The Sands of Time ,cover art"> <span class="pct">-90%</span></div>
-        <div class="body">
-          <h3>OVERCOOKED!</h3>
-          <p class="sprice"><s>₹799</s><b>₹79</b></p>
-          <p class="sinfo">Steam · <em>Ends 3 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-    <article class="sale st-steam x-red-dead-redemption-2" style="--h:69;--p:2868;--o:37">
-        <div class="sart"><img src="Images/Sales Images/rdr12.avif" alt="Red Dead Redemption 2 ,cover art"> <span class="pct">-67%</span></div>
-        <div class="body">
-          <h3>Red Dead Redemption & Red Dead Redemption 2 Bundle</h3>
-          <p class="sprice"><s>₹8,798</s><b>₹2,868</b></p>
-          <p class="sinfo">Steam · <em>Ends 16 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>   
-<article class="sale st-steam x-red-dead-redemption-2" style="--h:69;--p:2507;--o:37">
-        <div class="sart"> <img src="Images/Sales Images/RE requiem.avif" alt="Red Dead Redemption 2 ,cover art"><span class="pct">-43%</span></div>
-        <div class="body">
-          <h3>Resident Evil Requiem</h3>
-          <p class="sprice"><s>₹4,399</s><b>₹2,507</b></p>
-          <p class="sinfo">Steam · <em>Ends 16 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-
-	<article class="sale st-steam x-red-dead-redemption-2" style="--h:69;--p:149;--o:37">
-        <div class="sart"><img src="Images/Sales Images/astroneer.jpg" alt="Red Dead Redemption 2 ,cover art"> <span class="pct">-90%</span></div>
-        <div class="body">
-          <h3>Astroneer</h3>
-          <p class="sprice"><s>₹1,499</s><b>₹149</b></p>
-          <p class="sinfo">Steam · <em>Ends 16 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article> 
-	
-	<article class="sale st-steam x-red-dead-redemption-2" style="--h:69;--p:134;--o:37">
-        <div class="sart"><img src="Images/Sales Images/DlEs.avif" alt="Red Dead Redemption 2 ,cover art"><span class="pct">-90%</span></div>
-        <div class="body">
-          <h3>Dying Light Essentials Edition</h3>
-          <p class="sprice"><s>₹1,349</s><b>₹134</b></p>
-          <p class="sinfo">Steam · <em>Ends 16 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-	
-<article class="sale st-steam x-red-dead-redemption-2" style="--h:69;--p:660;--o:37">
-        <div class="sart"><img src="Images/Sales Images/HollowKnightSilksong.jpg" alt="Red Dead Redemption 2 ,cover art"><span class="pct">-25%</span></div>
-        <div class="body">
-          <h3>Hollow Knight Sliksong</h3>
-          <p class="sprice"><s>₹880</s><b>₹660</b></p>
-          <p class="sinfo">Steam · <em>Ends 16 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-	<article class="sale st-steam x-red-dead-redemption-2" style="--h:69;--p:224;--o:37">
-        <div class="sart"><img src="Images/Sales Images/control.jpg" alt="Red Dead Redemption 2 ,cover art"> <span class="pct">-85%</span></div>
-        <div class="body">
-          <h3>Control</h3>
-          <p class="sprice"><s>₹1,499</s><b>₹224</b></p>
-          <p class="sinfo">Steam · <em>Ends 16 Dec</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.steampowered.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-
-   
-    <!-- ##################################################################
-         EPIC GAMES (5)   <- search for "EPIC GAMES" to jump here
-         ################################################################## -->
-               
-
-  <!--  <article class="sale st-epic x-sherlock-holmes-chapter-one-deluxe-edition" style="--h:304;--p:300;--o:40">
-        <div class="sart"><img src="Images/sherlock-holmes-chapter-one-deluxe-edition.jpg" alt="Sherlock Holmes Chapter One Deluxe Edition ,cover art"><span class="pct">-90%</span></div>
-        <div class="body">
-          <h3>Sherlock Holmes Chapter One Deluxe Edition</h3>
-          <p class="sprice"><s>₹2,999</s><b>₹299.90</b></p>
-          <p class="sinfo">Epic Games. <em>Ends 01 Dec 9.30PM IST</em> · Lowest price ever</p></p>
-          <a class="btn" href="https://store.epicgames.com/p/sherlock-holmes-chapter-one--deluxe-edition" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article> -->
-	  <article class="sale st-epic x-it-takes-two" style="--h:330;--p:439.80">
-      <div class="sart"><img src="Images/ittakestwo.jpg" alt="It Takes Two cover art"><span class="pct">-80%</span></div>
+    <article class="sale st-eneba x-batman-arkham-collection" style="--h:1;--p:371;--o:42">
+      <div class="sart"><span class="pct">40% Cashback</span></div>
       <div class="body">
-        <h3>It Takes Two</h3>
-        <p class="sprice"><s>₹2,199</s><b>₹439.80</b></p>
-        <p class="sinfo">Steam · <em>Ends 17 Dec</em> · Lowest price ever</p>
-        <a class="btn" href="https://store.epicgames.com/p/it-takes-two" target="_blank" rel="noopener">View deal</a>
-      </div> 
-	</article> 
+        <h3>Batman Arkham Collection</h3>
+        <p class="sprice"><b>₹370.52</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span> · Lowest price ever</p>
+        <a class="btn" href="https://www.eneba.com/steam-batman-arkham-collection-steam-key-global/flashdeals" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
- <article class="sale st-epic x-it-takes-two" style="--h:330;--p:824.40">
-      <div class="sart"><img src="Images/ittakestwo.jpg" alt="It Takes Two cover art"><span class="pct">-70%</span></div>
+    <article class="sale st-eneba x-choo-choo-charles" style="--h:166;--p:81;--o:48">
+      <div class="sart"><span class="pct">-91%</span></div>
       <div class="body">
-        <h3>Alan Wake 2</h3>
-        <p class="sprice"><s>₹2,748</s><b>₹824.40</b></p>
-        <p class="sinfo">Steam · <em>Ends 17 Dec</em> · Lowest price ever</p>
-        <a class="btn" href="https://store.epicgames.com/p/alan-wake-2" target="_blank" rel="noopener">View deal</a>
-      </div> 
-	</article>
-	  <article class="sale st-epic x-it-takes-two" style="--h:330;--p:824.40">
-      <div class="sart"><img src="Images/ittakestwo.jpg" alt="It Takes Two cover art"><span class="pct">-50%</span></div>
+        <h3>Choo-Choo Charles</h3>
+        <p class="sprice"><s>₹880</s><b>₹80.99</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
+        <a class="btn" href="https://www.eneba.com/steam-choo-choo-charles-pc-steam-key-global/bf-supply" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
+
+    <article class="sale st-eneba x-dark-souls-remastered" style="--h:54;--p:375;--o:49">
+      <div class="sart"><span class="pct">-50%</span></div>
       <div class="body">
-        <h3>007 First Light</h3>
-        <p class="sprice"><s>₹3,499</s><b>₹1,749</b></p>
-        <p class="sinfo">Steam · <em>Ends 17 Dec</em> · Lowest price ever</p>
-        <a class="btn" href="https://store.epicgames.com/p/007-first-light-182cea" target="_blank" rel="noopener">View deal</a>
-      </div> 
-	</article>
-    <!-- ##################################################################
-         ENEBA GAMES (17)   <- search for "ENEBA GAMES" to jump here
-         ################################################################## -->
+        <h3>Dark Souls Remastered</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹374.84</b></p>
+        <p class="sinfo">Eneba · <span class="key">Xbox One</span></p>
+        <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <article class="sale st-eneba x-batman-arkham-collection" style="--h:1;--p:371;--o:3">
-        <div class="sart"><img src="Images/Sales Images/batman-arkham-collection.jpg" alt="Batman Arkham Collection cover art"><span class="pct">40% Cashback</span></div>
-        <div class="body">
-          <h3>Batman Arkham Collection</h3>
-          <p class="sprice"><b>₹381.58</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span>· Lowest price ever</p>
-          <a class="btn" href="https://www.eneba.com/steam-batman-arkham-collection-steam-key-global/flashdeals" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
+    <article class="sale st-eneba x-darksiders-warmastered-edition" style="--h:173;--p:86;--o:50">
+      <div class="sart"><span class="pct">-50%</span></div>
+      <div class="body">
+        <h3>Darksiders Warmastered Edition</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹86.35</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
+        <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <article class="sale st-eneba x-choo-choo-charles" style="--h:166;--p:81;--o:10">
-        <div class="sart"><img src="Images/Sales Images/choo choo charles.jpg" alt="Choo-Choo Charles cover art"><span class="pct">-91%</span></div>
-        <div class="body">
-          <h3>Choo-Choo Charles</h3>
-          <p class="sprice"><s>₹8,80</s><b>₹80.99</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
-          <a class="btn" href="https://www.eneba.com/steam-choo-choo-charles-pc-steam-key-global/bf-supply" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
+    <article class="sale st-eneba x-dying-light" style="--h:40;--p:184;--o:55">
+      <div class="sart"><span class="pct">-50%</span></div>
+      <div class="body">
+        <h3>Dying Light</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹183.87</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
+        <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <article class="sale st-eneba x-dark-souls-remastered" style="--h:54;--p:375;--o:11">
-        <div class="sart"><img src="Images/Sales Images/dark-souls-remastered-keyart.jpg" alt="Dark Souls Remastered cover art"> <span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Dark Souls Remastered</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹374.84</b></p>
-          <p class="sinfo">Eneba · <span class="key">Xbox One</span></p>
-          <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
+    <article class="sale st-eneba x-heavy-rain" style="--h:4;--p:162;--o:59">
+      <div class="sart"><span class="pct">-50%</span></div>
+      <div class="body">
+        <h3>Heavy Rain</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹161.52</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
+        <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <article class="sale st-eneba x-darksiders-warmastered-edition" style="--h:173;--p:86;--o:12">
-        <div class="sart"><img src="Images/Sales Images/darksiderswef.jpg" alt="Darksiders Warmastered Edition cover art"><span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Darksiders Warmastered Edition</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹86.35</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
-          <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
+    <article class="sale st-eneba x-human-fall-flat" style="--h:205;--p:101;--o:61">
+      <div class="sart"><span class="pct">-50%</span></div>
+      <div class="body">
+        <h3>Human Fall Flat</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹100.57</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
+        <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <article class="sale st-eneba x-dying-light" style="--h:40;--p:184;--o:17">
-        <div class="sart"><img src="Images/Sales Images/Dying-Light-cover-scaled.jpg" alt="Dying Light ,cover art"><span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Dying Light</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹183.87</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
-          <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
+    <article class="sale st-eneba x-jusant" style="--h:337;--p:163;--o:62">
+      <div class="sart"><span class="pct">-50%</span></div>
+      <div class="body">
+        <h3>Jusant</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹162.57</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
+        <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <article class="sale st-eneba x-heavy-rain" style="--h:4;--p:162;--o:21">
-        <div class="sart"><img src="Images/Sales Images/heavy rain.jpg" alt="Heavy Rain ,cover art"><span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Heavy Rain</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹161.52</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
-          <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
+    <article class="sale st-eneba x-mad-max" style="--h:209;--p:175;--o:65">
+      <div class="sart"><span class="pct">-50%</span></div>
+      <div class="body">
+        <h3>Mad Max</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹174.69</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
+        <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <article class="sale st-eneba x-human-fall-flat" style="--h:205;--p:101;--o:23">
-        <div class="sart"><img src="Images/Sales Images/humanff.jpg" alt="Human Fall Flat ,cover art"><span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Human Fall Flat</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹100.57</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
-          <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
+    <article class="sale st-eneba x-middle-earth-shadow-of-mordor" style="--h:81;--p:192;--o:67">
+      <div class="sart"><span class="pct">-50%</span></div>
+      <div class="body">
+        <h3>Middle-earth: Shadow of Mordor</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹191.99</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
+        <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <article class="sale st-eneba x-jusant" style="--h:337;--p:163;--o:24">
-        <div class="sart"><img src="Images/Sales Images/JUSANT.jpg" alt="Jusant ,cover art"> <span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Jusant</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹162.57</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
-          <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
+    <article class="sale st-eneba x-mortal-kombat-xl" style="--h:207;--p:215;--o:68">
+      <div class="sart"><span class="pct">-50%</span></div>
+      <div class="body">
+        <h3>Mortal Kombat XL</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹215.36</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
+        <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <article class="sale st-eneba x-mad-max" style="--h:209;--p:175;--o:27">
-        <div class="sart"><img src="Images/Sales Images/mad max.jpeg" alt="Mad Max ,cover art"><span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Mad Max</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹174.69</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
-          <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
+    <article class="sale st-eneba x-planet-of-lana" style="--h:243;--p:101;--o:70">
+      <div class="sart"><span class="pct">-50%</span></div>
+      <div class="body">
+        <h3>Planet of Lana</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹100.57</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
+        <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <article class="sale st-eneba x-middle-earth-shadow-of-mordor" style="--h:81;--p:192;--o:29">
-        <div class="sart"><img src="Images/Sales Images/11168393-middle-earth-shadow-of-war-wallpaper-1920x1200.jpg" alt="Middle-earth: Shadow of Mordor ,cover art"><span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Middle-earth: Shadow of Mordor</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹191.99</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
-          <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
+    <article class="sale st-eneba x-prince-of-persia-the-lost-crown" style="--h:59;--p:383;--o:71">
+      <div class="sart"><span class="pct">-50%</span></div>
+      <div class="body">
+        <h3>Prince of Persia: The Lost Crown</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹382.97</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
+        <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <article class="sale st-eneba x-mortal-kombat-xl" style="--h:207;--p:215;--o:30">
-        <div class="sart"><img src="Images/Sales Images/mortal-kombat-xl.jpg" alt="Mortal Kombat XL ,cover art"><span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Mortal Kombat XL</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹215.36</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
-          <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
+    <article class="sale st-eneba x-suicide-squad-kill-the-justice-league" style="--h:188;--p:199;--o:80">
+      <div class="sart"><span class="pct">-50%</span></div>
+      <div class="body">
+        <h3>Suicide Squad: Kill the Justice League</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹199.10</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
+        <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <article class="sale st-eneba x-planet-of-lana" style="--h:243;--p:101;--o:32">
-        <div class="sart"> <img src="Images/Sales Images/planet of lana.jpg" alt="Planet of Lana ,cover art"><span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Planet of Lana</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹100.57</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
-          <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
+    <article class="sale st-eneba x-suicide-squad-kill-the-justice-league-digital-deluxe-edition" style="--h:76;--p:204;--o:81">
+      <div class="sart"><span class="pct">-50%</span></div>
+      <div class="body">
+        <h3>Suicide Squad: Kill the Justice League Digital Deluxe Edition</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹204.18</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
+        <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <article class="sale st-eneba x-prince-of-persia-the-lost-crown" style="--h:59;--p:383;--o:33">
-        <div class="sart"><img src="Images/Sales Images/poptlc.avif" alt="Prince of Persia: The Lost Crown ,cover art"><span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Prince of Persia: The Lost Crown</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹382.97</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
-          <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
+    <article class="sale st-eneba x-the-quarry-eneba" style="--h:298;--p:341;--o:82">
+      <div class="sart"><span class="pct">-50%</span></div>
+      <div class="body">
+        <h3>The Quarry</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹341.32</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
+        <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
 
-    <article class="sale st-eneba x-suicide-squad-kill-the-justice-league" style="--h:188;--p:199;--o:42">
-        <div class="sart"><img src="Images/Sales Images/wallpapersden.com_suicide-squad-kill-the-justice-league-banner_3840x2160.jpg" alt="Suicide Squad: Kill the Justice League ,cover art"> <span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Suicide Squad: Kill the Justice League</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹199.10</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
-          <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-
-    <article class="sale st-eneba x-suicide-squad-kill-the-justice-league-digital-deluxe-edition" style="--h:76;--p:204;--o:43">
-        <div class="sart"><img src="Images/Sales Images/suicide-squad-kill-the-justice-league-digital-deluxe.jpg" alt="Suicide Squad: Kill the Justice League Digital Deluxe Edition ,cover art"> --><span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Suicide Squad: Kill the Justice League Digital Deluxe Edition</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹204.18</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
-          <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-
-    <article class="sale st-eneba x-the-quarry" style="--h:34;--p:341;--o:44">
-        <div class="sart"><img src="Images/Sales Images/The-Quarry-1-scaled.jpg" alt="The Quarry ,cover art"> <span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>The Quarry</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹341.32</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
-          <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-
-    <article class="sale st-eneba x-yakuza-6" style="--h:40;--p:174;--o:46">
-        <div class="sart"><img src="Images/Sales Images/Yakuza6.jpg" alt="Yakuza 6 ,cover art"><span class="pct">-50%</span></div>
-        <div class="body">
-          <h3>Yakuza 6</h3>
-          <p class="sprice"><s>₹3,299</s><b>₹173.71</b></p>
-          <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
-          <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
-        </div>
-      </article>
-
+    <article class="sale st-eneba x-yakuza-6" style="--h:40;--p:174;--o:84">
+      <div class="sart"><span class="pct">-50%</span></div>
+      <div class="body">
+        <h3>Yakuza 6</h3>
+        <p class="sprice"><s>₹3,299</s><b>₹173.71</b></p>
+        <p class="sinfo">Eneba · <span class="key">Steam Key</span></p>
+        <a class="btn" href="https://www.eneba.com/" target="_blank" rel="noopener">View deal</a>
+      </div>
+    </article>
   </div>
 </div></section>
 </main>
